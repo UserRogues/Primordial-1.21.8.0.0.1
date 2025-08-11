@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "primordial",
+	"version": "${version}",
+	"name": "primordial",
+	"description": "Discovery comes through smoke, steam, and risk.",
+	"authors": [
+		"OfNoKing"
+	],
+	"contact": {
+		"homepage": "https://legacy.curseforge.com/members/ofnoking",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/primordial/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.ofnoking.primordial.Primordial"
+		],
+		"fabric-datagen": [
+			"net.ofnoking.primordial.PrimordialDataGenerator"
+		],
+      "Client": [
+        "net.ohnoking.PrimordialClient"
+      ]
+	},
+	"mixins": [
+		"primordial.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
